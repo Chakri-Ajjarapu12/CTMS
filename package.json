@@ -1,0 +1,36 @@
+{
+  "name": "ctms-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "College Transportation Management System (CTMS) for Aditya Institute of Technology and Management (AITAM)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"blue,green\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend start",
+    "build:frontend": "npm --prefix frontend run build",
+    "preview:frontend": "npm --prefix frontend run preview",
+    "migrate:up": "npm --prefix backend run migrate:up",
+    "migrate:down": "npm --prefix backend run migrate:down",
+    "seed": "npm --prefix backend run seed",
+    "db:verify": "npm --prefix backend run db:verify",
+    "auth:verify": "npm --prefix backend run auth:verify",
+    "transport:unit": "npm --prefix backend run transport:unit",
+    "transport:verify": "npm --prefix backend run transport:verify",
+    "tracking:unit": "npm --prefix backend run tracking:unit",
+    "tracking:verify": "npm --prefix backend run tracking:verify",
+    "operations:verify": "npm --prefix backend run operations:verify",
+    "system:unit": "npm --prefix backend run system:unit",
+    "system:verify": "npm --prefix backend run system:verify",
+    "security:unit": "npm --prefix backend run security:unit",
+    "security:verify": "npm --prefix backend run security:verify"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=18.18.0",
+    "npm": ">=9.0.0"
+  }
+}

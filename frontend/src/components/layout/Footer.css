@@ -1,0 +1,101 @@
+.ctms-footer {
+  background-color: var(--color-navy);
+  color: rgba(255, 255, 255, 0.86);
+  margin-top: auto;
+  padding: var(--space-12) 0 var(--space-6);
+}
+
+.ctms-footer__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .ctms-footer__grid {
+    grid-template-columns: 1.5fr 1fr 1fr;
+  }
+}
+
+.ctms-footer__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.ctms-footer__mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  background-color: rgba(255, 255, 255, 0.14);
+  color: var(--color-white);
+}
+
+.ctms-footer__heading {
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: var(--space-3);
+}
+
+.ctms-footer__text {
+  font-size: var(--font-size-sm);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 42ch;
+}
+
+.ctms-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+}
+
+.ctms-footer__item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.ctms-footer__item svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #82b8ff;
+}
+
+.ctms-footer__link {
+  color: rgba(255, 255, 255, 0.82);
+  transition: color var(--transition-fast);
+}
+
+.ctms-footer__link:hover {
+  color: var(--color-white);
+}
+
+.ctms-footer__bottom {
+  margin-top: var(--space-10);
+  padding-top: var(--space-5);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: var(--font-size-xs);
+  color: rgba(255, 255, 255, 0.68);
+}
+
+@media (min-width: 768px) {
+  .ctms-footer__bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}

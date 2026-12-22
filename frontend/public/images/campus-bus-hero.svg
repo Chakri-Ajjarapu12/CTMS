@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Placeholder illustration of a college transportation bus on a campus route">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAF3FF" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+    <linearGradient id="busBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B3472" />
+      <stop offset="100%" stop-color="#1677F2" />
+    </linearGradient>
+    <linearGradient id="campusBuilding" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D7E6FA" />
+      <stop offset="100%" stop-color="#C2D8F6" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky background -->
+  <rect width="800" height="520" rx="24" fill="url(#sky)" />
+
+  <!-- Decorative subtle grid / route map lines -->
+  <path d="M 60 120 Q 220 40 380 120 T 720 110" fill="none" stroke="#1677F2" stroke-width="2.5" stroke-dasharray="8 8" opacity="0.28" />
+  <circle cx="110" cy="100" r="8" fill="#1677F2" opacity="0.35" />
+  <circle cx="380" cy="120" r="10" fill="#16A36A" opacity="0.45" />
+  <circle cx="670" cy="104" r="8" fill="#F5A623" opacity="0.5" />
+
+  <!-- Abstract campus silhouette -->
+  <rect x="64" y="218" width="132" height="162" rx="8" fill="url(#campusBuilding)" />
+  <rect x="82" y="242" width="22" height="24" rx="3" fill="#FFFFFF" opacity="0.7" />
+  <rect x="118" y="242" width="22" height="24" rx="3" fill="#FFFFFF" opacity="0.7" />
+  <rect x="154" y="242" width="22" height="24" rx="3" fill="#FFFFFF" opacity="0.7" />
+  <rect x="82" y="282" width="22" height="24" rx="3" fill="#FFFFFF" opacity="0.7" />
+  <rect x="118" y="282" width="22" height="24" rx="3" fill="#FFFFFF" opacity="0.7" />
+  <rect x="154" y="282" width="22" height="24" rx="3" fill="#FFFFFF" opacity="0.7" />
+
+  <rect x="572" y="196" width="164" height="184" rx="10" fill="url(#campusBuilding)" />
+  <polygon points="572,196 654,154 736,196" fill="#0B3472" opacity="0.18" />
+  <rect x="596" y="224" width="28" height="28" rx="4" fill="#FFFFFF" opacity="0.75" />
+  <rect x="640" y="224" width="28" height="28" rx="4" fill="#FFFFFF" opacity="0.75" />
+  <rect x="684" y="224" width="28" height="28" rx="4" fill="#FFFFFF" opacity="0.75" />
+  <rect x="596" y="272" width="28" height="28" rx="4" fill="#FFFFFF" opacity="0.75" />
+  <rect x="640" y="272" width="28" height="28" rx="4" fill="#FFFFFF" opacity="0.75" />
+  <rect x="684" y="272" width="28" height="28" rx="4" fill="#FFFFFF" opacity="0.75" />
+
+  <!-- Stylized trees -->
+  <circle cx="242" cy="328" r="28" fill="#16A36A" opacity="0.24" />
+  <rect x="238" y="346" width="8" height="34" rx="4" fill="#0B3472" opacity="0.22" />
+  <circle cx="534" cy="320" r="32" fill="#16A36A" opacity="0.24" />
+  <rect x="530" y="344" width="8" height="36" rx="4" fill="#0B3472" opacity="0.22" />
+
+  <!-- Ground & road -->
+  <rect x="0" y="378" width="800" height="142" fill="#E3ECF8" />
+  <rect x="0" y="388" width="800" height="72" fill="#172B4D" opacity="0.88" />
+  <line x1="20" y1="424" x2="780" y2="424" stroke="#FFFFFF" stroke-width="5" stroke-dasharray="36 28" opacity="0.55" />
+
+  <!-- Soft shadow beneath bus -->
+  <ellipse cx="398" cy="404" rx="224" ry="18" fill="#0B3472" opacity="0.28" />
+
+  <!-- GPS signal pulse above bus -->
+  <circle cx="496" cy="148" r="44" fill="#1677F2" opacity="0.10" />
+  <circle cx="496" cy="148" r="28" fill="#1677F2" opacity="0.18" />
+  <path d="M496 118c-12 0-22 10-22 22 0 16 22 36 22 36s22-20 22-36c0-12-10-22-22-22z" fill="#16A36A" />
+  <circle cx="496" cy="140" r="8" fill="#FFFFFF" />
+
+  <!-- Main campus bus illustration -->
+  <g transform="translate(152, 206)">
+    <!-- Roof AC units -->
+    <rect x="92" y="-14" width="88" height="18" rx="6" fill="#D7E6FA" />
+    <rect x="256" y="-12" width="76" height="16" rx="6" fill="#D7E6FA" />
+
+    <!-- Outer shell -->
+    <rect x="0" y="0" width="490" height="168" rx="28" fill="url(#busBody)" />
+    <!-- Lower white institutional stripe -->
+    <path d="M 0 106 L 490 106 L 490 140 Q 490 168 462 168 L 28 168 Q 0 168 0 140 Z" fill="#FFFFFF" />
+    <rect x="0" y="102" width="490" height="10" fill="#F5A623" />
+
+    <!-- Passenger windows -->
+    <rect x="24" y="24" width="72" height="62" rx="10" fill="#EAF3FF" />
+    <rect x="110" y="24" width="72" height="62" rx="10" fill="#EAF3FF" />
+    <rect x="196" y="24" width="72" height="62" rx="10" fill="#EAF3FF" />
+    <rect x="282" y="24" width="72" height="62" rx="10" fill="#EAF3FF" />
+    <!-- Door glass -->
+    <rect x="370" y="24" width="46" height="118" rx="8" fill="#EAF3FF" stroke="#0B3472" stroke-width="3" />
+    <line x1="393" y1="24" x2="393" y2="142" stroke="#0B3472" stroke-width="2" />
+    <!-- Front windshield -->
+    <path d="M 430 24 L 466 24 Q 482 24 482 40 L 482 86 L 430 86 Z" fill="#EAF3FF" />
+
+    <!-- Window glare lines -->
+    <line x1="38" y1="32" x2="54" y2="78" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+    <line x1="124" y1="32" x2="140" y2="78" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+    <line x1="210" y1="32" x2="226" y2="78" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+
+    <!-- Bus label on stripe -->
+    <text x="200" y="138" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="2" fill="#0B3472">CAMPUS SHUTTLE • CTMS</text>
+
+    <!-- Headlight & tail light -->
+    <rect x="470" y="120" width="20" height="16" rx="6" fill="#F5A623" />
+    <rect x="0" y="120" width="14" height="16" rx="4" fill="#E53935" />
+
+    <!-- Wheel arches -->
+    <circle cx="114" cy="168" r="38" fill="#172B4D" />
+    <circle cx="114" cy="168" r="24" fill="#FFFFFF" />
+    <circle cx="114" cy="168" r="11" fill="#0B3472" />
+
+    <circle cx="348" cy="168" r="38" fill="#172B4D" />
+    <circle cx="348" cy="168" r="24" fill="#FFFFFF" />
+    <circle cx="348" cy="168" r="11" fill="#0B3472" />
+  </g>
+
+  <!-- Floating placeholder label -->
+  <g transform="translate(36, 476)">
+    <rect x="0" y="-12" width="294" height="30" rx="15" fill="#FFFFFF" opacity="0.92" />
+    <text x="16" y="8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#0B3472">
+      Placeholder Illustration • Replace with campus photo
+    </text>
+  </g>
+</svg>

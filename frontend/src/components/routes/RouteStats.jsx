@@ -1,0 +1,3 @@
+import {Route as RouteIcon,MapPin,PauseCircle,Archive} from 'lucide-react';
+import Card from '../ui/Card';
+export default function RouteStats({stats}){const cards=[['Total Routes',stats?.total,RouteIcon,'var(--color-navy)'],['Active',stats?.active,MapPin,'var(--color-success)'],['Inactive',stats?.inactive,PauseCircle,'var(--color-warning)'],['Bus Stops',stats?.total_stops,Archive,'var(--color-primary)']];return <div className="ctms-route-stats">{cards.map(([label,value,Icon,color])=><Card key={label}><div className="ctms-stat"><span style={{background:`${color}18`,color}}><Icon size={20}/></span><div><strong>{value??0}</strong><small>{label}</small></div></div></Card>)}</div>;}

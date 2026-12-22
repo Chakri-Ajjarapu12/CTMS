@@ -1,0 +1,44 @@
+.ctms-spinner-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-8) var(--space-4);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.ctms-spinner-wrap--compact {
+  padding: var(--space-4);
+}
+
+.ctms-spinner {
+  border-radius: 50%;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-primary);
+  animation: ctms-spin 0.8s linear infinite;
+}
+
+.ctms-spinner--sm {
+  width: 22px;
+  height: 22px;
+  border-width: 2.5px;
+}
+
+.ctms-spinner--md {
+  width: 34px;
+  height: 34px;
+}
+
+.ctms-spinner--lg {
+  width: 44px;
+  height: 44px;
+  border-width: 4px;
+}
+
+@keyframes ctms-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

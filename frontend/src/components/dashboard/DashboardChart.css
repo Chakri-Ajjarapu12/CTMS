@@ -1,0 +1,30 @@
+.ctms-chart-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  height: 100%;
+}
+
+.ctms-chart-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.ctms-chart-card__title {
+  font-size: var(--font-size-lg);
+  color: var(--color-navy);
+}
+
+.ctms-chart-card__subtitle {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  margin-top: 0.15rem;
+}
+
+.ctms-chart-card__body {
+  width: 100%;
+  min-width: 0;
+}

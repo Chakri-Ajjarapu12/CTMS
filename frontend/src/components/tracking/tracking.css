@@ -1,0 +1,235 @@
+.ctms-trk-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+.ctms-trk-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.ctms-trk-heading h1 {
+  font-size: clamp(1.45rem, 3vw, 1.95rem);
+  color: var(--color-navy);
+}
+
+.ctms-trk-heading p {
+  color: var(--color-text-muted);
+  margin-top: 0.25rem;
+}
+
+.ctms-trk-actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.ctms-trk-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(300px, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.ctms-trk-map-shell {
+  background: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.ctms-trk-map-canvas {
+  width: 100%;
+  height: 460px;
+  min-height: 320px;
+}
+
+.ctms-trk-map-fallback {
+  padding: 1.15rem;
+  background: #f8fbff;
+}
+
+.ctms-trk-notice-ok,
+.ctms-trk-notice-warn,
+.ctms-trk-notice-err {
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  font-size: 0.9rem;
+}
+
+.ctms-trk-notice-ok {
+  background: var(--color-success-bg);
+  color: #116b49;
+  border: 1px solid #bde8d4;
+}
+
+.ctms-trk-notice-warn {
+  background: var(--color-warning-bg);
+  color: #8a5600;
+  border: 1px solid #f7d9a0;
+}
+
+.ctms-trk-notice-err {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+  border: 1px solid #f5bbb7;
+}
+
+.ctms-trk-driver-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.75rem;
+}
+
+.ctms-trk-big-btn {
+  min-height: 54px !important;
+  font-size: 1rem !important;
+}
+
+.ctms-trk-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.85rem;
+}
+
+.ctms-trk-dl {
+  margin: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.ctms-trk-dl > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--color-border-subtle);
+  padding-bottom: 0.45rem;
+}
+
+.ctms-trk-dl dt {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+
+.ctms-trk-dl dd {
+  margin: 0;
+  text-align: right;
+  font-weight: 600;
+  font-size: 0.88rem;
+  word-break: break-word;
+}
+
+.ctms-trk-bus-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  max-height: 460px;
+  overflow-y: auto;
+}
+
+.ctms-trk-bus-item {
+  text-align: left;
+  width: 100%;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 12px;
+  padding: 0.85rem;
+  background: var(--color-white);
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.ctms-trk-bus-item--selected {
+  border: 2px solid var(--color-primary);
+  background: var(--color-light-blue);
+}
+
+.ctms-trk-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  gap: 0.75rem;
+}
+
+.ctms-trk-filters input,
+.ctms-trk-filters select,
+.ctms-trk-form input,
+.ctms-trk-form select {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+  background: var(--color-white);
+  color: var(--color-text);
+  font-size: 0.9rem;
+}
+
+.ctms-trk-stops {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ctms-trk-stop-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 10px;
+  background: var(--color-white);
+}
+
+.ctms-trk-stop-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-navy);
+  color: var(--color-white);
+  display: inline-grid;
+  place-items: center;
+  font-size: 0.74rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.ctms-trk-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem 1rem;
+}
+
+.ctms-trk-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--color-navy);
+}
+
+@media (max-width: 960px) {
+  .ctms-trk-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .ctms-trk-map-canvas {
+    height: 360px;
+  }
+}
+
+@media (max-width: 700px) {
+  .ctms-trk-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ctms-trk-driver-controls {
+    grid-template-columns: 1fr;
+  }
+}

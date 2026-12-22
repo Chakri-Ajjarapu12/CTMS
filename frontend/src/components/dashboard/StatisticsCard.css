@@ -1,0 +1,72 @@
+.ctms-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  height: 100%;
+}
+
+.ctms-stat-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.ctms-stat-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-light-blue);
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.ctms-stat-card__icon--success {
+  background-color: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.ctms-stat-card__icon--warning {
+  background-color: var(--color-warning-bg);
+  color: #b77305;
+}
+
+.ctms-stat-card__icon--navy {
+  background-color: #e6ecf5;
+  color: var(--color-navy);
+}
+
+.ctms-stat-card__trend {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-neutral-bg);
+  color: var(--color-text-muted);
+}
+
+.ctms-stat-card__trend--up {
+  background-color: var(--color-success-bg);
+  color: #0f764c;
+}
+
+.ctms-stat-card__trend--down {
+  background-color: var(--color-danger-bg);
+  color: #b4231f;
+}
+
+.ctms-stat-card__value {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--color-navy);
+}
+
+.ctms-stat-card__label {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-text-muted);
+}

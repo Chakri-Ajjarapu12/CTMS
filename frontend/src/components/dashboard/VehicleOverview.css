@@ -1,0 +1,31 @@
+.ctms-vehicle-overview {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.ctms-vehicle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--color-bg);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.ctms-vehicle-row__left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.ctms-vehicle-row__count {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-navy);
+}

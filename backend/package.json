@@ -1,0 +1,49 @@
+{
+  "name": "ctms-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST API backend for the College Transportation Management System (CTMS)",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "migrate:up": "node scripts/migrate.js up",
+    "migrate:down": "node scripts/migrate.js down",
+    "migrate:create": "node scripts/migrate-create.js",
+    "seed": "node scripts/seed.js",
+    "db:verify": "node scripts/verify-schema.js",
+    "auth:verify": "node tests/auth.integration.test.js",
+    "transport:unit": "node tests/qrAndPassToken.unit.test.js",
+    "transport:verify": "node tests/transport.integration.test.js",
+    "tracking:unit": "node tests/eta.unit.test.js",
+    "tracking:verify": "node tests/tracking.integration.test.js",
+    "operations:verify": "node tests/operations.integration.test.js",
+    "system:unit": "node tests/exportFormatters.unit.test.js",
+    "system:verify": "node tests/system.integration.test.js",
+    "security:unit": "node tests/security.unit.test.js",
+    "security:verify": "node tests/security.integration.test.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "ctms-monorepo": "file:..",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "node-pg-migrate": "^7.9.0",
+    "nodemailer": "^6.9.16",
+    "pg": "^8.13.3",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}

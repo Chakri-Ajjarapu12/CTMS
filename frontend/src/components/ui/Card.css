@@ -1,0 +1,30 @@
+.ctms-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-6);
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.ctms-card--compact {
+  padding: var(--space-4);
+}
+
+.ctms-card--spacious {
+  padding: var(--space-8);
+}
+
+.ctms-card--interactive:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(22, 119, 242, 0.25);
+}
+
+.ctms-card--tinted {
+  background-color: var(--color-light-blue);
+  border-color: rgba(22, 119, 242, 0.16);
+}

@@ -1,0 +1,101 @@
+.ctms-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid transparent;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+  white-space: nowrap;
+}
+
+.ctms-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.ctms-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.ctms-btn--sm {
+  min-height: 38px;
+  padding: 0.45rem 0.9rem;
+  font-size: var(--font-size-xs);
+}
+
+.ctms-btn--lg {
+  min-height: 48px;
+  padding: 0.8rem 1.6rem;
+  font-size: var(--font-size-base);
+}
+
+.ctms-btn--primary {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  box-shadow: 0 4px 12px rgba(22, 119, 242, 0.24);
+}
+
+.ctms-btn--primary:hover:not(:disabled) {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  box-shadow: 0 6px 16px rgba(11, 52, 114, 0.25);
+}
+
+.ctms-btn--secondary {
+  background-color: var(--color-light-blue);
+  color: var(--color-navy);
+  border-color: rgba(22, 119, 242, 0.2);
+}
+
+.ctms-btn--secondary:hover:not(:disabled) {
+  background-color: #dcebff;
+  color: var(--color-navy);
+}
+
+.ctms-btn--outline {
+  background-color: var(--color-white);
+  color: var(--color-navy);
+  border-color: var(--color-border);
+}
+
+.ctms-btn--outline:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background-color: var(--color-light-blue);
+}
+
+.ctms-btn--navy {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+}
+
+.ctms-btn--navy:hover:not(:disabled) {
+  background-color: var(--color-navy-dark);
+  color: var(--color-white);
+}
+
+.ctms-btn--danger {
+  background-color: var(--color-danger);
+  color: var(--color-white);
+}
+
+.ctms-btn--danger:hover:not(:disabled) {
+  background-color: #c62828;
+  color: var(--color-white);
+}
+
+.ctms-btn--full {
+  width: 100%;
+}
